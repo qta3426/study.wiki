@@ -16,5 +16,5 @@ Welcome to the study wiki!
   * 용어2-1
 # 문서링크
 [Test](https://github.com/qta3426/study)
-[미생성 문서1](https://github.com/qta3426/wiki/미생성)
+[미생성 문서1](https://github.com/qta3426/study/wiki/미생성)
 [[미생성 문서2]]
